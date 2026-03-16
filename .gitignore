@@ -1,0 +1,14 @@
+# Flutter
+.dart_tool/
+.idea/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+.metadata
+build/
+.puro.json
+.vscode/
+WhatsApp Image 2026-03-12 at 10.11.08 AM.jpeg
+ios/Pods/
+ios/.symlinks/
+android/.gradle/
